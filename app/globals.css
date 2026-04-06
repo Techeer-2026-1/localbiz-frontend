@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply text-gray-900 bg-white;
+}
+
+/* prose 스타일 커스터마이징 */
+.prose p {
+  @apply my-1;
+}
+.prose ul, .prose ol {
+  @apply my-1;
+}
+.prose li {
+  @apply my-0.5;
+}
+.prose h1, .prose h2, .prose h3 {
+  @apply font-semibold;
+}
